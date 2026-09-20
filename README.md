@@ -93,6 +93,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Projects & Demos
 
+- **[Astra Flash Orchestrator](https://github.com/ethanplusai/astra-flash-orchestrator)** – Codex skill that keeps Astra on planning and review while DeepSeek V4.1 Flash handles implementation.
 - **[OpenAI Web Chatbot UI](https://github.com/mckaywrigley/chatbot-ui)** – Beautiful ChatGPT clone for running locally.
 - **[Notion AI](https://www.notion.so/product/ai)** – Uses OpenAI for writing and productivity enhancements.
 - **[Raycast AI](https://www.raycast.com/ai)** – MacOS productivity tool enhanced with OpenAI API.
