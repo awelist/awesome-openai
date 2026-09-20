@@ -78,6 +78,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Code Interpreter / Advanced Data Analysis](https://openai.com/blog/chatgpt-plugins#code-interpreter)** – Execute code and analyze files inside ChatGPT.
 - **[GitHub Copilot](https://github.com/features/copilot)** – AI pair programmer powered by Codex, developed with GitHub.
 
+- **[NextReset](https://nextreset.ai/)** – Independent, source-linked Codex reset history and official OpenAI incident tracking, with a browser-local personal timer.
+
+
 ## Learning Resources
 
 - **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)** – Examples and guides for working with the OpenAI API.
