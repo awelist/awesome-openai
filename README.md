@@ -77,6 +77,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[OpenAI Codex](https://openai.com/blog/openai-codex)** – AI system that translates natural language into code.
 - **[Code Interpreter / Advanced Data Analysis](https://openai.com/blog/chatgpt-plugins#code-interpreter)** – Execute code and analyze files inside ChatGPT.
 - **[GitHub Copilot](https://github.com/features/copilot)** – AI pair programmer powered by Codex, developed with GitHub.
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** – MIT-licensed MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) enabling Codex and OpenAI agents to issue virtual Visa/Mastercard cards, buy travel eSIMs, and purchase gift cards.
 
 ## Learning Resources
 
