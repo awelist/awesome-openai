@@ -96,6 +96,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[OpenAI Web Chatbot UI](https://github.com/mckaywrigley/chatbot-ui)** – Beautiful ChatGPT clone for running locally.
 - **[Notion AI](https://www.notion.so/product/ai)** – Uses OpenAI for writing and productivity enhancements.
 - **[Raycast AI](https://www.raycast.com/ai)** – MacOS productivity tool enhanced with OpenAI API.
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** – MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ## Security & Ethics
 
